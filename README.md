@@ -2,7 +2,7 @@
 
 ![Block & Unblock Internet Access Using GPO. Prepared by Nisar Muhammad.](assets/repository-banner.png)
 
-**[Download the illustrated guide (PDF)](Documentation/Block_Unblock_Internet_GPO_Guide.pdf?raw=1)** · [Browse the PDF](Documentation/Block_Unblock_Internet_GPO_Guide.pdf) · [Download from release v1.0.0](https://github.com/nisarnis-prog/Block-Unblock-Internet-Using-GPO/releases/download/v1.0.0/Block_Unblock_Internet_GPO_Guide.pdf)
+**[Download the complete illustrated beginner PDF guide](Documentation/Block_Unblock_Internet_GPO_Guide.pdf?raw=1)** · **[Read the PDF on GitHub](Documentation/Block_Unblock_Internet_GPO_Guide.pdf)** · [Download from release v1.0.0](https://github.com/nisarnis-prog/Block-Unblock-Internet-Using-GPO/releases/download/v1.0.0/Block_Unblock_Internet_GPO_Guide.pdf)
 
 Configure and reverse a centrally managed, user-scoped Windows proxy restriction. The 14-page illustrated guide follows a fictional computer-lab exam pilot from baseline capture through verification and rollback.
 
