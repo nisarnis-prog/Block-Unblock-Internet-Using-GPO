@@ -2,9 +2,9 @@
 
 ![Block & Unblock Internet Access Using GPO. Prepared by Nisar Muhammad.](assets/repository-banner.png)
 
-**[Download the complete illustrated beginner PDF guide](Documentation/Block_Unblock_Internet_GPO_Guide.pdf?raw=1)** · **[Read the PDF on GitHub](Documentation/Block_Unblock_Internet_GPO_Guide.pdf)** · [Download from release v1.0.0](https://github.com/nisarnis-prog/Block-Unblock-Internet-Using-GPO/releases/download/v1.0.0/Block_Unblock_Internet_GPO_Guide.pdf)
+**[Download the complete illustrated beginner PDF guide](Documentation/Block_Unblock_Internet_GPO_Guide.pdf?raw=1)** · **[Read the PDF on GitHub](Documentation/Block_Unblock_Internet_GPO_Guide.pdf)** · [Archived 14-page guide (v1.0.0)](https://github.com/nisarnis-prog/Block-Unblock-Internet-Using-GPO/releases/download/v1.0.0/Block_Unblock_Internet_GPO_Guide.pdf)
 
-Configure and reverse a centrally managed, user-scoped Windows proxy restriction. The 14-page illustrated guide follows a fictional computer-lab exam pilot from baseline capture through verification and rollback.
+Configure and reverse a centrally managed, user-scoped Windows proxy restriction. This complete Windows Server 2022 beginner tutorial uses 51 numbered instructions across 32 pages, with illustrated clicks and fields, expected results, and a complete Block-to-Unblock walkthrough for a fictional lab pilot.
 
 ## What the guide covers
 
